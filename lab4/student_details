@@ -1,8 +1,11 @@
 usn = input("Enter USN: ")
 name = input("Enter Name: ")
 course = input("Enter Course: ")
-
+collage_name = input("Enter collage name:")
+email = input("enter email:")
 print("\nStudent Details:")
 print("USN:", usn)
 print("Name:", name)
 print("Course:", course)
+print("collage,name1 :",  collage_name)
+print("email:", email)
