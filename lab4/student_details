@@ -1,0 +1,8 @@
+usn = input("Enter USN: ")
+name = input("Enter Name: ")
+course = input("Enter Course: ")
+
+print("\nStudent Details:")
+print("USN:", usn)
+print("Name:", name)
+print("Course:", course)
